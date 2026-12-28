@@ -58,6 +58,8 @@ make
 - `tools/stickers.py` — sticker là SVG; sửa xong chạy `python3 tools/gen_assets.py` (cần Pillow, NumPy, Node + Playwright).
 - `tests/run.sh <ảnh> <thư mục ra>` — test phần xử lý ảnh trên PC với AddressSanitizer.
 
-## Thành phần bên ngoài
+## Giấy phép
 
-libnds / BlocksDS (Zlib), [stb_image](https://github.com/nothings/stb) (public domain), font [Baloo 2](https://github.com/google/fonts/tree/main/ofl/baloo2) (OFL, xem `tools/fonts/OFL.txt`).
+Mã nguồn, sticker và icon của Tách! dùng giấy phép [MIT](LICENSE).
+
+Thành phần bên ngoài giữ giấy phép riêng: libnds / BlocksDS (Zlib), [stb_image](https://github.com/nothings/stb) (public domain), font [Baloo 2](https://github.com/google/fonts/tree/main/ofl/baloo2) (OFL, xem `tools/fonts/OFL.txt`).
